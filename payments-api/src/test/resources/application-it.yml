@@ -1,0 +1,9 @@
+payments:
+  outbox:
+    poll-interval: 100ms
+
+management:
+  tracing:
+    export:
+      otlp:
+        enabled: false
